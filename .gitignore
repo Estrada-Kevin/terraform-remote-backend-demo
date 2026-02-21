@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraform.lock.hcl
+
+# Variable files (aca irian los secrets en caso de que los quiera poner)
+*.tfvars
+*.tfvars.json
+
+# Plan files
+*.tfplan
+
+# OS
+.DS_Store
+Thumbs.db
